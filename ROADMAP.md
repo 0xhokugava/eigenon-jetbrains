@@ -46,13 +46,13 @@ Extend language support beyond a single file.
 
 Introduce a stable boundary between the IDE plugin and the Eigenon CLI.
 
-- CLI version and capability detection
-- A documented, machine-readable invocation and output contract
-- Background process execution with cancellation and timeouts
-- Structured presentation of CLI errors and diagnostics
-- Compatibility handling for unsupported CLI versions
+- CLI version and capability detection through Eigenon CLI protocol v1
+- Typed protocol envelopes, capabilities, diagnostics, source ranges, and error results
+- Background process execution with cancellation, timeouts, and bounded output
+- Compatibility handling for unsupported CLI versions and malformed responses
+- Capability-driven OpenQASM feature detection
 
-This milestone depends on a stable OpenQASM import or validation contract in the main [Eigenon](https://github.com/0xhokugava/eigenon) project.
+The protocol foundation and Settings compatibility check are implemented. Editor actions, run configurations, and presentation of command-specific diagnostics remain part of later milestones.
 
 ## 0.6 — Run workflow
 
