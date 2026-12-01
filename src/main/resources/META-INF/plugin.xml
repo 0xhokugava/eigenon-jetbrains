@@ -17,6 +17,7 @@
             <li>Configurable colors under <b>Editor | Color Scheme | OpenQASM</b></li>
             <li>Eigenon executable discovery from <code>PATH</code> or an explicit path
                 under <b>Settings | Tools | Eigenon</b></li>
+            <li>Eigenon CLI protocol v1 compatibility and OpenQASM capability checks</li>
         </ul>
 
         <p>This initial release does not yet provide semantic validation, completion,
